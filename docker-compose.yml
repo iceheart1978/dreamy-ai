@@ -3,7 +3,9 @@ services:
     image: timescale/timescaledb:latest-pg16
     env_file: .env
     ports: ["5432:5432"]
-    volumes: [dbdata:/var/lib/postgresql/data]
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro
   redis:
     image: redis:7-alpine
     ports: ["6379:6379"]
