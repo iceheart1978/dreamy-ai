@@ -2,7 +2,7 @@
 
 - [x] 0 Environment + Codex↔Claude review loop
 - [x] 1 Full design document (architecture, data model, risk policy)
-- [ ] 2 Historical database (TimescaleDB)
+- [x] 2 Historical database (TimescaleDB)
 - [ ] 3 TradingView integration (webhooks + Pine Script)
 - [ ] 4 Stocks / Crypto / Forex analysis engines
 - [ ] 5 Global markets understanding engine
